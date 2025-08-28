@@ -1,0 +1,951 @@
+ACCT_ID,BILL_CYC_CD,SETUP_DT,CURRENCY_CD,ACCT_MGMT_GRP_CD,ALERT_INFO,BILL_AFTER_DT,PROTECT_CYC_SW,CIS_DIVISION,MAILING_PREM_ID,PROTECT_PREM_SW,COLL_CL_CD,CR_REVIEW_DT,POSTPONE_CR_RVW_DT,INT_CR_REVIEW_SW,CUST_CL_CD,BILL_PRT_INTERCEPT,NO_DEP_RVW_SW,BUD_PLAN_CD,VERSION,PROTECT_DIV_SW,ACCESS_GRP_CD
+6429659999,    ,01-Jan-10,USD,,,,N,OH   ,113012357,N,RESID     ,,01-Jan-14,N,R       ,,N,RES-BUD ,9,N,***         
+4554268603,    ,01-Jan-10,USD,,,,N,OH   ,7984456540,N,COM/IND   ,,01-Jan-14,N,C       ,,N,        ,8,N,***         
+8178167660,    ,27-Jul-11,USD,,,,N,OH   ,8831219015,N,COM/IND   ,,01-Jan-14,N,I       ,,N,        ,5,N,***         
+7725627364,    ,06-Nov-11,USD,,,,N,OH   ,8751836320,N,RESID     ,,01-Jan-14,N,R       ,,N,RES-BUD ,6,N,***         
+8186429839,M1OH,01-Feb-12,USD,,,,N,OH   ,6895970151,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+7060845202,M1OH,15-Oct-11,USD,,,,N,OH   ,2036177181,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+493587822,M2OH,01-Sep-11,USD,,,,N,OH   ,7656388114,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+129367943,M1OH,01-Feb-12,USD,,,,N,OH   ,5277269396,N,RESID     ,01-Jan-16,01-Jan-14,N,R       ,,N,        ,2,N,***         
+5674620901,M3OH,01-Feb-12,USD,,,,N,OH   ,4923345033,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+8058742114,M1OH,01-Sep-11,USD,,,,N,OH   ,1620380973,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,8,N,***         
+2857866962,M2OH,10-Nov-11,USD,,,,N,OH   ,2106591094,N,RESID     ,20-Feb-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+3189957103,M1OH,01-Feb-12,USD,,,,N,OH   ,8165289082,N,RESID     ,18-Jan-23,,Y,R       ,,N,RES-BUD ,11,N,***         
+2904300324,M4OH,02-Jan-12,USD,,,,N,OH   ,9965556143,N,RESID     ,28-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+7716726908,M3OH,01-Sep-11,USD,,,,N,OH   ,4777982727,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,1,N,***         
+3058041796,M1OH,15-Oct-11,USD,,,,N,OH   ,8033373775,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,6,N,***         
+9210746158,M1OH,01-Sep-11,USD,,,,N,OH   ,8459470290,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+9001476265,M1OH,01-Sep-11,USD,,,,N,OH   ,3976808244,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,2,N,***         
+1942004381,M4OH,15-Oct-11,USD,,,,N,OH   ,1190728513,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+6675867865,M3OH,02-Jan-12,USD,,,,N,OH   ,3737123684,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+7076225590,M1OH,01-Dec-11,USD,,,,N,OH   ,6324949722,N,RESID     ,20-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+6151748811,M1OH,10-Nov-11,USD,,,,N,OH   ,1127080790,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,7,N,***         
+7219671546,M1OH,15-Oct-11,USD,,,,N,OH   ,781310405,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+1953535030,M4OH,01-Sep-11,USD,,,,N,OH   ,9014790849,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+8066716818,M4OH,15-Oct-11,USD,,,,N,OH   ,3042048797,N,RESID     ,20-Mar-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+2099122524,M1OH,01-Sep-11,USD,,,,N,OH   ,2761539776,N,COM/IND   ,08-Jan-23,01-Jan-14,N,I       ,,N,        ,2,N,***         
+1714311613,M3OH,01-Mar-12,USD,,,,N,OH   ,8948136906,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+5755096485,M3OH,01-Sep-11,USD,,,,N,OH   ,730428464,N,COM/IND   ,18-Mar-13,,Y,C       ,,N,        ,1,N,***         
+9855769775,M4OH,01-Sep-11,USD,,,,N,OH   ,9104493907,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+6714846428,M3OH,01-Sep-11,USD,,,,N,OH   ,3948671721,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+6596611365,M2OH,10-Nov-11,USD,,,,N,OH   ,3657867184,N,COM/IND   ,08-Jan-23,,N,C       ,,N,COM-BUD ,2,N,***         
+7713870142,M3OH,01-Sep-11,USD,,,,N,OH   ,2689202121,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+8794229931,M3OH,01-Sep-11,USD,,,,N,OH   ,3769561910,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+9882743698,M4OH,01-Sep-11,USD,,,,N,OH   ,4858075677,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+6651026823,M3OH,02-Jan-12,USD,,,,N,OH   ,5899750955,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+4931085892,M2OH,02-Jan-12,USD,,,,N,OH   ,2164911185,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,5,N,***         
+8334609511,M2OH,01-Dec-11,USD,,,,N,OH   ,9810324530,N,COM/IND   ,18-Jan-23,,N,C       ,,N,COM-BUD ,10,N,***         
+5911294452,M4OH,01-Sep-11,USD,,,,N,OH   ,7387009471,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+1728523945,M1OH,15-Oct-11,USD,,,,N,OH   ,3204238964,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+5083069125,M1OH,01-Mar-12,USD,,,,N,OH   ,58401104,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+4815861840,M4OH,15-Oct-11,USD,,,,N,OH   ,9791193819,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+9899882325,M4OH,01-Sep-11,USD,,,,N,OH   ,6961138144,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+9642970556,M3OH,01-Dec-11,USD,,,,N,OH   ,6704226375,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+6219629895,M1OH,10-Nov-11,USD,,,,N,OH   ,9781268754,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+4620298810,M3OH,02-Jan-12,USD,,,,N,OH   ,6096013829,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,11,N,***         
+4559410291,M2OH,01-Sep-11,USD,,,,N,OH   ,1620666110,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+746007421,M3OH,15-Oct-11,USD,,,,N,OH   ,4307646280,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+3195389998,M1OH,10-Nov-11,USD,,,,N,OH   ,6757028857,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,4,N,***         
+96130763,M1OH,01-Feb-12,USD,,,,N,OH   ,7157386582,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+6264278399,M1OH,15-Oct-11,USD,,,,N,OH   ,3325534218,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+1173339069,M1OH,10-Nov-11,USD,,,,N,OH   ,2649054088,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,M4OH,02-Jan-12,USD,,,,N,OH   ,426828325,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,7,N,***         
+,M3OH,01-Mar-12,USD,,,,N,OH   ,3664385758,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,M2OH,10-Nov-11,USD,,,,N,OH   ,9759118052,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,M3OH,10-Nov-11,USD,,,,N,OH   ,1714136530,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,M4OH,01-Mar-12,USD,,,,N,OH   ,7874604179,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,9,N,***         
+,M1OH,01-Feb-12,USD,,,,N,OH   ,7028690500,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,M1OH,01-Dec-11,USD,,,,N,OH   ,1072256404,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,ALOP,01-Mar-12,USD,,,,N,OH   ,378087922,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,M1OH,01-Sep-11,USD,,,,N,OH   ,783593405,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,11,N,***         
+,M2OH,15-Oct-11,USD,,,,N,OH   ,2482538177,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,M3OH,15-Oct-11,USD,,,,N,OH   ,7328857529,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,M1OH,01-Mar-12,USD,,,,N,OH   ,5148087664,N,COM/IND   ,01-Jan-16,,N,C       ,,N,        ,1,N,***         
+,M2OH,01-Feb-12,USD,,,,N,OH   ,7579020747,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,M2OH,01-Dec-11,USD,,,,N,OH   ,7536974001,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,4301412843,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,M2OH,10-Nov-11,USD,,,,N,OH   ,4911239030,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,4,N,***         
+,M2OH,01-Sep-11,USD,,,,N,OH   ,3895371406,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,7,N,***         
+,M4OH,01-Feb-12,USD,,,,N,OH   ,160531636,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,M3OH,01-Sep-11,USD,,,,N,OH   ,2073503368,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,6,N,***         
+,M2OH,01-Dec-11,USD,,,,N,OH   ,7582239972,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,4255678660,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,M1OH,01-Feb-12,USD,,,,N,OH   ,8306533860,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,M1OH,01-Feb-12,USD,,,,N,OH   ,8099440181,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,M3OH,15-Oct-11,USD,,,,N,OH   ,2739297291,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,11,N,***         
+,M2OH,15-Oct-11,USD,,,,N,OH   ,6157344931,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,M1OH,01-Feb-12,USD,,,,N,OH   ,3846260552,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,6,N,***         
+,M4OH,01-Sep-11,USD,,,,N,OH   ,2966454105,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,M4OH,15-Oct-11,USD,,,,N,OH   ,2701388358,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,5,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,5716161822,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,M3OH,10-Nov-11,USD,,,,N,OH   ,5402142667,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+,M2OH,01-Mar-12,USD,,,,N,OH   ,8688653508,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,4893084253,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,M3OH,01-Feb-12,USD,,,,N,OH   ,1687132787,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,M3OH,15-Oct-11,USD,,,,N,OH   ,5065275219,N,RESID     ,01-Jan-16,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,M1OH,01-Sep-11,USD,,,,N,OH   ,3204749289,N,COM/IND   ,08-Jan-23,01-Jan-14,N,C       ,,N,        ,2,N,***         
+,M3OH,10-Nov-11,USD,,,,N,OH   ,8809882608,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,1342976043,N,COM/IND   ,01-Jan-16,,Y,I       ,,N,        ,6,N,***         
+,M1OH,01-Dec-11,USD,,,,N,OH   ,4637407617,N,COM/IND   ,01-Jan-16,,N,C       ,,N,COM-BUD ,2,N,***         
+,M4OH,01-Sep-11,USD,,,,N,OH   ,5739223120,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,M4OH,01-Sep-11,USD,,,,N,OH   ,9002993334,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,M2OH,01-Sep-11,USD,,,,N,OH   ,7361615503,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,7107683335,N,COM/IND   ,20-Dec-11,01-Jan-14,N,C       ,,N,        ,2,N,***         
+,M1OH,15-Oct-11,USD,,,,N,OH   ,6139018272,N,RESID     ,22-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+,M1OH,01-Mar-12,USD,,,,N,OH   ,8266606224,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,M2OH,15-Oct-11,USD,,,,N,OH   ,236685342,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,3,N,***         
+,M1OH,01-Dec-11,USD,,,,N,OH   ,3763591782,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+,M4OH,01-Sep-11,USD,,,,N,OH   ,9822289770,N,RESID     ,23-Jan-13,,N,R       ,,N,RES-BUD ,7,N,***         
+,M4OH,01-Mar-12,USD,,,,N,OH   ,9560230243,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,M3OH,01-Sep-11,USD,,,,N,OH   ,3736843047,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,3,N,***         
+,M2OH,01-Mar-12,USD,,,,N,OH   ,8413216511,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,01-Mar-12,USD,,,,N,OH   ,8768903904,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,2205243592,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,02-Jan-12,USD,,,,N,OH   ,7585216372,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,6435827857,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,9000672522,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,01-Feb-12,USD,,,,N,OH   ,7443005549,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,7,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,3004333218,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,8651513283,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,6819732363,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,01-Mar-12,USD,,,,N,OH   ,2466912428,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,6596330728,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,5575706037,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,15-Oct-11,USD,,,,N,OH   ,6059774620,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,9,N,***         
+,,01-Dec-11,USD,,,,N,OH   ,1503223241,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,188800641,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Dec-11,USD,,,,N,OH   ,9484336643,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,7,N,***         
+,,02-Jan-12,USD,,,,N,OH   ,5346619102,N,RESID     ,22-Mar-13,,Y,R       ,,N,RES-BUD ,7,N,***         
+,,10-Nov-11,USD,,,,N,OH   ,7350590988,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,15-Oct-11,USD,,,,N,OH   ,8502224581,N,RESID     ,01-Jan-16,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,7567452286,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Mar-12,USD,,,,N,OH   ,5026059610,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,02-Jan-12,USD,,,,N,OH   ,5423411115,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,8670648185,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,15-Oct-11,USD,,,,N,OH   ,3422961163,N,RESID     ,28-Mar-13,,Y,R       ,,N,RES-BUD ,8,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,4613635282,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Dec-11,USD,,,,N,OH   ,5901769367,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,7,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,8536789909,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,5,N,***         
+,,01-Feb-12,USD,,,,N,OH   ,3166351503,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,7,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,9789128324,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,10-Nov-11,USD,,,,N,OH   ,3756272666,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,01-Dec-11,USD,,,,N,OH   ,2792755361,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,01-Mar-12,USD,,,,N,OH   ,5914850706,N,COM/IND   ,19-Feb-13,,N,C       ,,N,        ,1,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,4278620633,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,7,N,***         
+,,02-Jan-12,USD,,,,N,OH   ,9708794137,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,15-Oct-11,USD,,,,N,OH   ,6641519377,N,COM/IND   ,28-Mar-13,,Y,I       ,,N,        ,1,N,***         
+,,10-Nov-11,USD,,,,N,OH   ,6876596924,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,01-Dec-11,USD,,,,N,OH   ,5324077709,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,940596414,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,02-Jan-12,USD,,,,N,OH   ,6365622160,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,15-Oct-11,USD,,,,N,OH   ,997325292,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,4,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,8560483309,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,8,N,***         
+,,02-Jan-12,USD,,,,N,OH   ,9091746396,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,9492104121,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,9273850244,N,RESID     ,28-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,10-Nov-11,USD,,,,N,OH   ,3361604432,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,171934303,N,COM/IND   ,01-Jan-16,,N,C       ,,N,COM-BUD ,2,N,***         
+,,01-Mar-12,USD,,,,N,OH   ,3432473109,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,11,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,6192868621,N,COM/IND   ,31-Mar-13,,Y,C       ,,N,        ,2,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,3190256320,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,3,N,***         
+,,01-Sep-11,USD,,,,N,OH   ,4380930439,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,11,N,***         
+,,,USD,,,,N,OH   ,2650693992,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,1770887545,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,4262316868,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,6148685128,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,236439316,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,725655657,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,1269604601,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,USD,,,,N,OH   ,7548066567,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,847645899,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,USD,,,,N,OH   ,9962691694,N,RESID     ,27-Mar-13,,Y,R       ,,N,RES-BUD ,10,N,***         
+,,,USD,,,,N,OH   ,6756740228,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,9114244198,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,6771408589,N,RESID     ,20-Dec-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,USD,,,,N,OH   ,7098350972,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,3311551574,N,COM/IND   ,01-Jan-16,,Y,I       ,,N,        ,1,N,***         
+,,,USD,,,,N,OH   ,8118830400,N,COM/IND   ,20-Feb-12,01-Jan-14,N,C       ,,N,        ,2,N,***         
+,,,USD,,,,N,OH   ,8732782832,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,7131310209,N,RESID     ,20-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,4783709476,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,4540650031,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,USD,,,,N,OH   ,3705280671,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,4984813406,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,7774413483,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,4172869416,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,5,N,***         
+,,,USD,,,,N,OH   ,966917950,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,8660981329,N,RESID     ,27-Mar-13,,Y,R       ,,N,RES-BUD ,12,N,***         
+,,,USD,,,,N,OH   ,8840249251,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,USD,,,,N,OH   ,9175345612,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,9,N,***         
+,,,USD,,,,N,OH   ,883365203,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,6201308027,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,924875995,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,USD,,,,N,OH   ,7179740709,N,COM/IND   ,01-Jan-16,,Y,C       ,,N,COM-BUD ,7,N,***         
+,,,USD,,,,N,OH   ,6912533424,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+,,,USD,,,,N,OH   ,9589218078,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,5676661076,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,6767316381,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,2771048521,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,6910762337,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,7227409204,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,1278264404,N,RESID     ,20-Dec-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,USD,,,,N,OH   ,4745265452,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,USD,,,,N,OH   ,7008763048,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,USD,,,,N,OH   ,1054470490,N,RESID     ,27-Mar-13,,Y,R       ,,N,RES-BUD ,12,N,***         
+,,,USD,,,,N,OH   ,6788367633,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,6377569129,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,5330340966,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,7955065992,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,USD,,,,N,OH   ,4131367606,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,USD,,,,N,OH   ,9514346606,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,USD,,,,N,OH   ,7872968775,N,RESID     ,22-Mar-13,,N,R       ,,N,RES-BUD ,9,N,***         
+,,,,,,,N,OH   ,6236738702,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,7160205536,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,6372030680,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,8382240194,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,8115032909,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,9,N,***         
+,,,,,,,N,OH   ,5715089914,N,COM/IND   ,01-Jan-16,,Y,I       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,7562142226,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,5357775109,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,15,N,***         
+,,,,,,,N,OH   ,6558744744,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,N,OH   ,9602276989,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,2320625755,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,N,OH   ,2990332303,N,RESID     ,22-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,4018732464,N,RESID     ,27-Mar-13,,Y,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,7214243151,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,N,OH   ,1369874232,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,N,OH   ,3994599258,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,9498188104,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,N,OH   ,6375947496,N,RESID     ,28-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,9712043182,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,1,N,***         
+,,,,,,,N,OH   ,2109466131,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,7756646196,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,6198979223,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,12,N,***         
+,,,,,,,N,OH   ,5173206774,N,COM/IND   ,08-Jan-23,,N,C       ,,N,COM-BUD ,6,N,***         
+,,,,,,,N,OH   ,239538907,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,N,OH   ,4905999489,N,RESID     ,23-Jan-13,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,2338003341,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,749805835,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,4538614356,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,4234508083,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,N,OH   ,7348449450,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,10,N,***         
+,,,,,,,N,OH   ,7871558559,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,5481911080,N,COM/IND   ,01-Jan-16,,N,C       ,,N,COM-BUD ,7,N,***         
+,,,,,,,N,OH   ,8064589360,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,N,OH   ,8461940865,N,RESID     ,23-Jan-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,1170376749,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,3462866371,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,6882672915,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,7199319782,N,RESID     ,22-Mar-13,,Y,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,4181828436,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,6050363081,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,8100938623,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,3575782459,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,1954995660,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,5210386708,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,4098130426,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,3846366415,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,3495448272,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,6255843784,N,RESID     ,21-Nov-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,2984473508,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,N,OH   ,6239864556,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,8953448198,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,8775099529,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,6118244765,N,RESID     ,27-Mar-13,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,831517217,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,9232186132,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,5316622910,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,4359091426,N,RESID     ,23-Jan-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,8360361781,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,7739017793,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,N,OH   ,3983578934,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,5987550820,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,821433118,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,9758761681,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,N,OH   ,5780078633,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,7638317762,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,2324986742,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,N,OH   ,7171306094,N,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,N,OH   ,8393115564,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,5865024624,N,RESID     ,29-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,583444834,N,COM/IND   ,31-Mar-13,,Y,I       ,,N,        ,7,N,***         
+,,,,,,,N,OH   ,7693654061,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,8136505904,N,COM/IND   ,31-Mar-13,,Y,C       ,,N,        ,1,N,***         
+,,,,,,,N,OH   ,5691048800,N,COM/IND   ,01-Jan-16,,N,I       ,,N,        ,1,N,***         
+,,,,,,,N,OH   ,7423912959,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,5580589207,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,N,OH   ,4303052747,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,1763549295,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,1187313167,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,N,OH   ,553179554,N,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,N,OH   ,1895598870,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,N,OH   ,8694795162,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,7771156446,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,1528213737,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,1844860604,N,COM/IND   ,08-Jan-23,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,N,OH   ,991657629,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,7118141153,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,9085214051,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,943453180,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,773025244,N,RESID     ,22-Feb-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,2714975231,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,3167059339,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,8048136141,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,2402714980,N,RESID     ,21-Nov-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,N,OH   ,4216283777,N,RESID     ,23-Jan-13,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,N,OH   ,9690894368,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,169815193,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,7945646461,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,N,OH   ,4767824126,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,N,OH   ,9569955194,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,N,OH   ,369976256,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,3,N,***         
+,,,,,,,,OH   ,113064487,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,5504197465,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,OH   ,4666437764,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,OH   ,3608914085,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,2098441616,N,RESID     ,20-Dec-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,OH   ,339460159,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,161111490,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,OH   ,2168089596,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,OH   ,7504256726,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,OH   ,8145443452,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,OH   ,9919971723,N,COM/IND   ,08-Jan-23,01-Jan-14,N,I       ,,N,        ,2,N,***         
+,,,,,,,,OH   ,8283741650,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,OH   ,9395852669,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,9128645384,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,OH   ,1135623490,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,OH   ,4474725396,N,RESID     ,20-Feb-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,OH   ,8651338200,N,RESID     ,21-Nov-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,OH   ,5630642065,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,2435824178,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,7154244388,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,5476350203,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,8147887099,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,3,N,***         
+,,,,,,,,OH   ,1188425972,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,OH   ,921218687,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,OH   ,9944399646,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,1802638775,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,258273538,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,4220270122,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,5426387515,N,COM/IND   ,01-Jan-16,,N,I       ,,N,        ,3,N,***         
+,,,,,,,,OH   ,55949109,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,10,N,***         
+,,,,,,,,OH   ,7466497247,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,OH   ,3564235761,N,RESID     ,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,21,N,***         
+,,,,,,,,OH   ,9737531155,N,COM/IND   ,01-Jan-16,,N,C       ,,N,COM-BUD ,6,N,***         
+,,,,,,,,OH   ,8850043133,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,OH   ,7802814970,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,9579484779,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,,OH   ,2384933257,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,2326172921,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,9,N,***         
+,,,,,,,,OH   ,2705074932,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,226930262,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,OH   ,58115967,N,COM/IND   ,01-Jan-16,,N,C       ,,N,COM-BUD ,4,N,***         
+,,,,,,,,OH   ,4880838067,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,OH   ,4499006757,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,OH   ,2206371872,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,OH   ,9772287306,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,11,N,***         
+,,,,,,,,OH   ,626883525,N,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,,OH   ,3099863354,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,8511587364,N,RESID     ,29-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,OH   ,8314789201,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,OH   ,8683395696,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,,,4781134210,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,,,889168240,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,2066540623,N,RESID     ,29-Mar-13,,Y,R       ,,N,RES-BUD ,10,N,***         
+,,,,,,,,,3278054577,N,COM/IND   ,15-Feb-12,01-Jan-14,N,I       ,,N,        ,2,N,***         
+,,,,,,,,,82398627,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,4324720167,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,8597754717,N,RESID     ,27-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,1978903369,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,9562652418,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,4281072628,N,RESID     ,20-Mar-12,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,4807187957,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,,,1713076480,N,RESID     ,20-Feb-13,,N,R       ,,N,RES-BUD ,9,N,***         
+,,,,,,,,,4835171825,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,6630291128,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,4721706012,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,3763336465,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,5807056113,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,4838391050,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,7295927605,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,,4016560797,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,5991787673,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,6486151772,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,4876498552,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,6878328900,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,7990439919,N,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,9775263706,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,4691401332,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,,1566628495,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,8593126864,N,RESID     ,31-Mar-12,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,201992323,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,1481525058,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,7924655449,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,15,N,***         
+,,,,,,,,,9313886635,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,1805315958,N,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,4,N,***         
+,,,,,,,,,4798647479,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,5868711752,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,5312827697,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,,1415713969,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,,,3333833459,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,5197220346,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,1904551802,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,2,N,***         
+,,,,,,,,,401850677,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,6155960344,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,5098436665,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,,,5582505248,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,3747327417,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,5605566546,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,3296623705,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,4385137472,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,825640151,N,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,COM/IND   ,01-Jan-16,,N,I       ,,N,        ,1,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,27-Mar-13,,Y,R       ,,N,RES-BUD ,10,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,21-Nov-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,3,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,COM/IND   ,20-Dec-11,01-Jan-14,N,I       ,,N,        ,2,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,20-Dec-11,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,N,COM/IND   ,01-Jan-16,,N,C       ,,N,COM-BUD ,2,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,22-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,26-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,COM/IND   ,18-Mar-13,,N,C       ,,N,        ,1,N,***         
+,,,,,,,,,,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,1,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,N,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,N,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,COM/IND   ,25-Mar-13,,N,I       ,,N,        ,3,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,20-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,22-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,,RESID     ,20-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,2,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,Y,R       ,,N,RES-BUD ,10,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,28-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,Y,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,01-Jan-15,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,COM/IND   ,18-Mar-13,,N,I       ,,N,        ,1,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,7,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,18-Jan-23,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,RESID     ,23-Jan-13,,N,R       ,,N,RES-BUD ,9,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,COM/IND   ,19-Mar-12,01-Jan-14,N,C       ,,N,        ,2,N,***         
+,,,,,,,,,,,COM/IND   ,01-Jan-16,,Y,I       ,,N,        ,12,N,***         
+,,,,,,,,,,,RESID     ,01-Jan-16,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,27-Mar-13,,Y,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,,,,RESID     ,25-Mar-13,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,RESID     ,08-Jan-23,01-Jan-14,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,COM/IND   ,18-Mar-13,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,,,,,RESID     ,26-Mar-13,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,COM/IND   ,01-Jan-16,01-Jan-14,N,I       ,,N,        ,2,N,***         
+,,,,,,,,,,,,01-Jan-16,,Y,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,25-Mar-13,,N,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,20-Mar-13,,N,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,,,25-Mar-13,,Y,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,8,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,4,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,        ,2,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,C       ,,N,COM-BUD ,11,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,C       ,,N,COM-BUD ,10,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,C       ,,N,COM-BUD ,13,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,C       ,,N,COM-BUD ,11,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,        ,2,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,9,Y,***         
+,,,,,,,,,,,,08-Jan-23,01-Jan-14,N,R       ,,N,RES-BUD ,28,N,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,15,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,9,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,4,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,4,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C-O     ,,N,        ,7,Y,MICHELIN    
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C-O     ,,N,        ,8,Y,MICHELIN    
+,,,,,,,,,,,,,01-Jan-14,N,C-O     ,,N,        ,5,Y,MICHELIN    
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,5,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,3,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,10,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,9,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,4,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,10,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,C       ,,N,COM-BUD ,37,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,C       ,,N,        ,7,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,6,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,RES-BUD ,8,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,7,Y,***         
+,,,,,,,,,,,,01-Jan-16,01-Jan-14,N,R       ,,N,        ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,22,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,12,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,8,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,11,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,7,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,N       ,,N,        ,12,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,7,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,2,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,2,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,        ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,4,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,26,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,24,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,13,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,15,Y,***         
+,,,,,,,,,,,,,01-Jan-14,Y,R       ,,N,RES-BUD ,16,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,9,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,20,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,        ,3,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,10,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,C       ,,N,COM-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,        ,3,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,11,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,,01-Jan-14,N,R       ,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,6,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,1,Y,***         
+,,,,,,,,,,,,,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,C       ,,N,COM-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,C       ,,N,COM-BUD ,4,N,***         
+,,,,,,,,,,,,,,N,C       ,,N,COM-BUD ,4,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,N,C       ,,N,COM-BUD ,2,Y,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,1,Y,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,2,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,3,N,***         
+,,,,,,,,,,,,,,N,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,C       ,,N,COM-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,C       ,,N,COM-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,C       ,,N,COM-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,5,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,C       ,,N,COM-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,3,N,***         
+,,,,,,,,,,,,,,,C       ,,N,COM-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,C       ,,N,COM-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,R       ,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,2,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,8,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,6,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,N,        ,1,N,***         
+,,,,,,,,,,,,,,,,,N,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,N,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,        ,1,N,***         
+,,,,,,,,,,,,,,,,,,COM-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,COM-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,        ,1,N,***         
+,,,,,,,,,,,,,,,,,,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,2,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,7,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,6,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,4,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,9,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,5,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,        ,1,N,***         
+,,,,,,,,,,,,,,,,,,        ,1,N,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,1,Y,***         
+,,,,,,,,,,,,,,,,,,        ,1,N,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,RES-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,COM-BUD ,3,Y,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,7,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,5,Y,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,7,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,6,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,1,N,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,4,Y,***         
+,,,,,,,,,,,,,,,,,,,5,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,2,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,3,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,N,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,Y,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
+,,,,,,,,,,,,,,,,,,,,,***         
